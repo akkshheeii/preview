@@ -1,0 +1,414 @@
+
+html, body{
+    background-color: #171717;
+    height:100%;
+    width: 100%;
+    margin: 40px 0;
+}
+p{
+    margin:0;
+    padding:0;
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    gap:4vw;
+    width:90%;
+    height:100%;
+    margin: auto;
+}
+.projecto{
+    position:fixed;
+    inset:0;
+    display: none;
+       /* Hidden by default */
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(0,0,0,.55);
+    backdrop-filter:blur(8px);
+
+    z-index:9999;
+    
+}
+.projectdetails{
+        width:min(80vw,1000px);
+    height:min(80vh,800px);
+
+    background:#202020;
+    color:white;
+
+    border-radius:20px;
+    padding:30px;
+
+    overflow-y:auto;
+
+    position:relative;
+    }   
+    .psno{
+        font-size: 0.8rem;
+        font-family: inter;
+        color:rgb(135, 197, 255);
+        padding: 5px 5px;
+
+    }
+    .ptitle{
+        font-size: 2rem;
+        font-family: 'Space Grotesk',Arial, Helvetica, sans-serif;
+
+    }
+    .stitle{
+        font-family: "JetBrains Mono";
+        font-weight: bold;
+        color:#6969f7;
+        font-size: 1rem;
+        margin: 20px 0px;
+    }
+    .pdesc{
+        font-family: inter,Arial;
+        margin-bottom: 10px;
+    }
+    .skillbox button{
+        color:white;
+        background-color: #6969f7;
+        border:0;
+        padding: 10px 10px;
+        border-radius: 10px;
+        margin-right: 10px;
+        font-weight: bold;
+        font-family: inter,Arial;
+        font-size: 0.8rem;
+    }
+    .featurebox{
+
+        width: auto;
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        font-family: inter;
+        font-size: 1rem;
+    }
+    .demoVideo{
+        width: 100%;
+        aspect-ratio: 16 / 9; 
+
+    }
+    .footerbuttons{
+        margin: 50px 10px;
+        font-size: 1rem;
+        a{  
+            cursor: pointer;
+            text-decoration: none;
+            font-family: 'JetBrains Mono',Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            color:#ffffff;
+    }
+    a:hover{
+      color: #6969f7;
+      font-weight: bold;  
+    }
+}
+.close{
+    position:absolute;
+    right:20px;
+    top:20px;
+
+    border:none;
+    background:none;
+
+    color:white;
+    font-size:2rem;
+    cursor:pointer;
+}
+
+.TopC{
+    display: flex;
+    height: min(50px,10%);
+    p{
+        font-family: 'Space Grotesk',Arial, Helvetica, sans-serif;
+        height: 100%;
+        font-size: clamp(1rem,3rem,1rem);
+        font-weight: bold;
+        color:rgb(135, 197, 255);
+
+    }
+}
+.aboutme{
+    margin:0;
+    padding: 0;
+    display:flex;
+    align-items:left;
+    justify-content:center;
+    flex-direction: column;
+
+    width:100%;
+    font-family: Inter;
+    height: min(600px,25%);
+    
+}
+.aboutme1{
+    font-size: clamp(3rem, 7vw,4rem);
+    color: #ffffff;
+    margin:0;
+    font-family: 'JetBrains Mono';
+
+}
+.aboutme2{
+    font-size: clamp(3rem, 7vw, 6rem);
+    color: #6969f7;
+    font-family: 'JetBrains Mono';
+    margin-top: -15px;
+    margin-bottom: 0px;
+}
+.subhead{
+    font-weight: bold;
+    font-size: clamp(1rem, 3vw, 1rem);
+    font-family: 'Space Grotesk',Arial, Helvetica, sans-serif;
+    max-width: 80%;
+    color: #ffffff;
+    margin-top: -10px;
+    margin-bottom: 0px;
+}
+
+.skills{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    height: min(200px,4%);
+}
+.skillicon{
+    height: 100%;
+    font-size: 40px;
+    
+}
+.projectscore{
+    position: relative;
+    background-color: #6969f7;
+    padding: 20px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.projects{
+    flex:1 1 450px;
+    min-height:350px;
+    
+    background:antiquewhite;
+    padding: 20px;
+}
+.pti{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: min(80px,15%);
+    p{
+        font-family: 'Space Grotesk',Arial, Helvetica, sans-serif;
+        font-size: 1.5rem;
+        font-weight: bold;
+
+    }
+    button{
+        background-color:transparent;
+        border:1;
+        height: 100%;
+        border-radius: 5px;
+        padding: 5px 10px;
+        transition: all 1s ease linear;
+        font-family: Inter;
+        border:none;
+        
+    }
+    button:hover{
+        background-color: #6969f7;
+        color: white;
+        
+
+    }
+}
+
+.Desc{
+    font-family: inter;
+    font-size: 1rem;
+
+}
+.pbuttons{
+    width: 100%;
+    min-height: min(30%,300px);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    button{
+        width: 40%;
+        padding: 10px;
+        background-color: #6969f7;
+        color:white;
+        font-weight: bold;
+        font-family: inter;
+        border: 1px #6969f7 solid;
+        border-radius: 10px;
+        transition: all 0.3s;
+        
+
+    }
+    button:hover{
+        background-color: transparent;
+        transform:translateY(-5px);
+        color: black;
+
+    }
+}
+.features{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    font-family: inter;
+}
+.ft{
+    color: #6969f7;
+    width: 100%;
+    font-family:'Space Grotesk';
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.moredata{
+    display: flex;
+}
+.moretext{
+    display: none;
+}
+.githu{
+    position: absolute;
+    top:0;
+    left:0;
+    img{
+        width: 50px;
+        animation: swing 1s ease-in-out infinite alternate;
+        height: 50px;
+
+    }
+}
+.githu img:hover{
+    animation-play-state: paused;
+}
+
+
+
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: none;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #6969f7;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8b8bff;
+}
+
+@keyframes swing{
+    from{
+        transform: rotate(-12deg);
+    }
+    to{
+        transform: rotate(12deg);
+    }
+}
+
+.contactbuttons{
+    margin-top:40px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.cbtn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    min-width:220px;
+    padding:16px 28px;
+
+    text-decoration:none;
+    color:white;
+
+    border:1px solid #3b3b4f;
+    border-radius:12px;
+
+    font-family:'JetBrains Mono';
+    transition:.3s;
+}
+
+.cbtn:hover{
+    background:#6969f7;
+    border-color:#6969f7;
+    transform:translateY(-5px);
+}
+
+.contact{
+    width: 100%;
+    height: min(600px,80%);
+    padding-bottom: 80px;
+}
+
+.contacthead{
+    font-size: clamp(1rem,3rem,2rem);
+    color: white;
+    font-family: 'JetBrains Mono',Arial, Helvetica, sans-serif;
+}
+.contactsub{
+    font-size: clamp(1rem,3rem,2rem);
+    color: white;
+    font-family: 'JetBrains Mono',Arial, Helvetica, sans-serif;
+}
+
+
+@media (max-width: 770px) {
+    .aboutme2{
+        margin-bottom: 20px;
+    }
+    #skilled {
+        display: none;
+    }
+    .TopC{
+            margin-bottom: 20px;
+    }
+    .pbuttons{
+        justify-content: center;
+        flex-direction: column;
+        gap:10px;
+        align-items: center;
+        .pb{
+            height: 100%;
+            width: 100%;
+        }
+    }
+    .features{
+        
+        display: none;
+    }
+    .moredata{
+        display: none;
+    }
+    .moretext{
+        display: flex;
+    }
+    .keyf{
+        display: none;
+    }
+    
+}
+    
